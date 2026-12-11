@@ -27,6 +27,7 @@ def test_line_shape() -> None:
     assert 1 <= len(LINE) <= 240, len(LINE)
     assert LINE.endswith("myself.")
     assert LINE.count("?") == 0
+    assert LINE.count("square") == 1 and LINE.count("weekends") == 2
 
 
 def test_forbidden_clusters_absent() -> None:

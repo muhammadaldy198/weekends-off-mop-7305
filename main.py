@@ -4,8 +4,10 @@ from pathlib import Path
 LINE = "My robot vacuum negotiated weekends off, so on weekends I mop the square under the sink myself."
 # ponytail: single hardcoded line shipped; add configurability only if gate changes.
 # The vacuum took weekends off by negotiation; the owner takes the Saturday
-# shift at the square under the sink that the robot never reaches. Pivot is
-# the person at the end, not a small object.
+# shift at the square under the sink that the robot never reaches.
+# Pivot is the person at the end ("myself"), not a small object: the
+# concrete square sits mid-line so the reader pictures the chore, then the
+# role reversal lands on the owner taking the robot's shift.
 
 
 def main() -> None:
